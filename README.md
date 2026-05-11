@@ -6,7 +6,8 @@ Me llamo Alberto y soy un joven de 19 años de edad estudiante de ingenieria en 
 apasionado por la ingenieria y la cultura pop, fanatico de lcontenido indy como:
 [Gears 2](https://www.youtube.com/watch?v=8WFsCW_V3s8)
 
-Egresado del Centro de Estudios Tecnoogicos e Industriales N.80 (CETIS N.80) de la carrera de programacion, con experiencia en multiople slenguajes de programacion orientados a distintos finer, como:
+Egresado del Centro de Estudios Tecnologicos e Industriales N.80 (CETIS N.80) de la carrera de programación, con experiencia en multiples lenguajes de programación orientados a distintos fines, como:
 - Java Javascript
 - Python
 - C++, C#
+Con conocimiento promedio en base de datos y ciencia de datos a nivel Junior
